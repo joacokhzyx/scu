@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SCU: Semantic Comprehension Universal"
+abstract: >-
+  A prototype pipeline for language-, noise-, and error-agnostic meaning
+  representation, combining robust normalization, multilingual anchoring
+  (LaBSE), English-pivot AMR extraction (NLLB-200 + amrlib), and a
+  sheaf-inspired structural consistency score.
+authors:
+  - family-names: Heredia
+    given-names: Joaquín
+version: 0.1.0
+date-released: 2026-07-04
+license: MIT
+keywords:
+  - natural language processing
+  - semantics
+  - abstract meaning representation
+  - multilingual
+  - meaning representation

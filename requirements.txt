@@ -1,0 +1,14 @@
+# Core runtime dependencies for the SCU prototype.
+# A CUDA-capable GPU (e.g. Colab T4) is strongly recommended.
+sentence-transformers
+transformers
+sacremoses
+unidecode
+amrlib
+spacy
+networkx
+requests
+numpy
+
+# After installing, download the spaCy English model used by amrlib:
+#   python -m spacy download en_core_web_sm
